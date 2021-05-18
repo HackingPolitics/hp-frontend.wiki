@@ -1,4 +1,4 @@
-# Stages:
+## Stages:
 
 Frontend:
 
@@ -11,7 +11,7 @@ Backend:
 * Stage: https://api-dev.hpo.vrok.de/
 
 
-Design:
+## Design:
 
 * Screens: https://www.figma.com/file/dyXEcObufka4rA7Gi3D7pr/20210414_FCP-Stadtratsantrag?node-id=0%3A1
 * Prototyp: https://www.figma.com/proto/dyXEcObufka4rA7Gi3D7pr/20210414_FCP-Stadtratsantrag?node-id=102%3A8033&scaling=min-zoom&page-id=0%3A1&hide-ui=1
