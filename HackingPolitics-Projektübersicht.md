@@ -3,7 +3,7 @@
 Frontend:
 
 * Live: https://hacking-politics.netlify.app/
-* Stage:
+* Stage: https://testing-hacking-politics.netlify.app/
 
 Backend:
 
