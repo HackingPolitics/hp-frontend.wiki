@@ -8,8 +8,8 @@ Frontend:
 Backend:
 
 * Live: 
-* Stage: api-stage.hpo.vrok.de, socket-stage.hpo.vrok.de
-* Dev: api-dev.hpo.vrok.de, socket-dev.hpo.vrok.de
+* Stage: https://api-stage.hpo.vrok.de, https://socket-stage.hpo.vrok.de
+* Dev: https://api-dev.hpo.vrok.de, https://socket-dev.hpo.vrok.de
 
 
 ## Design:
