@@ -2,8 +2,8 @@
 
 Frontend:
 
-* Live: https://hacking-politics.netlify.app/
-* Stage: https://testing-hacking-politics.netlify.app/
+* Live: https://hacking-politics.de/
+* Stage: https://testing.hacking-politics.de/
 
 Backend:
 
