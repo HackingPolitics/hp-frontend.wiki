@@ -7,7 +7,7 @@ Frontend:
 
 Backend:
 
-* Live: https://backend.hacking-politics.de, https://socket-stage.hpo.vrok.de
+* Live: https://backend.hacking-politics.de, https://socket.hacking-politics.de
 * Stage: https://api-stage.hpo.vrok.de, https://socket-stage.hpo.vrok.de
 * Dev: https://api-dev.hpo.vrok.de, https://socket-dev.hpo.vrok.de
 
